@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soundtrack Swap: West Side Story</title>
+<style>
+  :root {
+    --ink: #1d1b26;
+    --muted: #5b5868;
+    --paper: #fbf8f3;
+    --card: #ffffff;
+    --line: #e4ded4;
+    --red: #c8323c;
+    --red-soft: #fbe9ea;
+    --blue: #2b4c9b;
+    --blue-soft: #e8edf9;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font: 18px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+  }
+  header {
+    background: var(--ink);
+    color: #fff;
+    padding: 40px 20px 34px;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; }
+  header p { margin: 0 0 6px; color: #c9c6d6; font-size: 15px; letter-spacing: .06em; text-transform: uppercase; }
+  h1 { margin: 0; font-size: clamp(34px, 6vw, 54px); line-height: 1.05; }
+  h1 span { color: #ff6b74; }
+  header .lead { margin-top: 14px; font-size: 19px; color: #e9e7f0; text-transform: none; letter-spacing: 0; max-width: 640px; }
+  main { padding: 28px 20px 60px; }
+  section { margin: 0 0 28px; }
+  h2 { font-size: 24px; margin: 0 0 12px; }
+  .step {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin-bottom: 16px;
+    display: grid;
+    grid-template-columns: 54px 1fr;
+    gap: 4px 16px;
+  }
+  .num {
+    grid-row: span 3;
+    width: 48px; height: 48px;
+    border-radius: 50%;
+    background: var(--red);
+    color: #fff;
+    font-weight: 700;
+    font-size: 22px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .step h3 { margin: 0; font-size: 21px; }
+  .time { color: var(--muted); font-size: 15px; font-weight: 600; }
+  .step p, .step ul, .step ol { margin: 6px 0 0; }
+  .step ul, .step ol { padding-left: 22px; }
+  .frame {
+    background: var(--blue-soft);
+    border-left: 4px solid var(--blue);
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin-top: 10px;
+  }
+  .frame div { margin: 4px 0; }
+  .hint { color: var(--muted); font-size: 15px; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+  th, td { text-align: left; padding: 11px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: #f2eee7; font-size: 15px; }
+  tr:last-child td { border-bottom: 0; }
+  td a { color: var(--blue); font-weight: 600; text-decoration: none; }
+  td a:hover { text-decoration: underline; }
+  .email {
+    background: var(--card);
+    border: 2px solid var(--red);
+    border-radius: 14px;
+    padding: 20px 22px;
+  }
+  .email .to { font-weight: 700; word-break: break-all; }
+  pre {
+    white-space: pre-wrap;
+    background: var(--red-soft);
+    border-radius: 8px;
+    padding: 14px;
+    font: 16px/1.6 ui-monospace, Consolas, monospace;
+    margin: 12px 0;
+  }
+  .buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+  button, .btn {
+    font: inherit; font-size: 16px; font-weight: 600;
+    border: 0; border-radius: 999px;
+    padding: 10px 20px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+  }
+  .btn { background: var(--red); color: #fff; }
+  button { background: var(--ink); color: #fff; }
+  .rules { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+  .rules span { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font-size: 15px; }
+  .score td:first-child { width: 70px; font-weight: 700; color: var(--red); }
+  footer { color: var(--muted); font-size: 14px; text-align: center; padding: 0 20px 40px; }
+  @media (max-width: 560px) {
+    .step { grid-template-columns: 1fr; }
+    .num { grid-row: auto; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p>Multicultural Music Studies · Mr. Draper</p>
+    <h1>Soundtrack <span>Swap</span></h1>
+    <p class="lead">You've seen West Side Story. Now find a song from YOUR life that's about the same thing, and see if your partner can hear the connection.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <div class="rules">
+      <span>One partner the whole time</span>
+      <span>Clean versions only</span>
+      <span>Volume low during the swap</span>
+      <span>Email due by 10:32</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>What to do</h2>
+
+    <div class="step">
+      <div class="num">1</div>
+      <h3>Find your pair</h3>
+      <div class="time">On your own · until 9:40</div>
+      <div>
+        <ul>
+          <li>Pick <strong>one West Side Story song</strong> from the list below.</li>
+          <li>Pick <strong>one song YOU actually listen to</strong> that's about the same thing.</li>
+          <li>Find the best <strong>20-30 seconds</strong> of each, and note where each clip starts.</li>
+          <li>Be ready to name one musical thing you hear in both clips.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="num">2</div>
+      <h3>Swap</h3>
+      <div class="time">With your partner · until 9:55</div>
+      <div>
+        <ul>
+          <li>Play both of your clips. <strong>Don't explain!</strong></li>
+          <li>Your partner guesses what the songs are about and one musical thing that connects them.</li>
+          <li>Then tell them what you were going for. Switch.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="num">3</div>
+      <h3>Listening party</h3>
+      <div class="time">Whole class · from 9:55</div>
+      <div>
+        <p>When it's your turn, play 20 seconds of your song and say:</p>
+        <div class="frame">
+          <div>"My West Side Story song is ___ and my song is ___."</div>
+          <div>"They're both about ___."</div>
+          <div>"Listen for ___ in both."</div>
+        </div>
+        <p>Then your partner says what they guessed first.</p>
+        <p class="hint">Musical things to listen for: tritone, leitmotif, syncopation, tempo, instruments, loud and soft, tension and release, a repeated idea.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="num">4</div>
+      <h3>Email Mr. Draper</h3>
+      <div class="time">On your own · by 10:32</div>
+      <div><p>Four lines, written by you. Template below.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>West Side Story songs</h2>
+    <p class="hint">Click a song to search for it on YouTube.</p>
+    <table>
+      <thead><tr><th>Song</th><th>What it's about</th></tr></thead>
+      <tbody id="songs"></tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>The email</h2>
+    <div class="email">
+      <div>To: <span class="to">Benjamin.Draper@kent.k12.wa.us</span></div>
+      <div>Subject: <strong>Soundtrack Swap - Your Name</strong></div>
+      <pre id="template">1. My songs: ___ (starts at __:__) and ___ (starts at __:__).
+2. My partner was ___. Their songs were ___ and ___.
+3. Before they explained, I guessed their songs were about ___. They were really about ___.
+4. The pair that surprised me most in the listening party was ___'s, because ___.</pre>
+      <div class="buttons">
+        <a class="btn" id="mailto" href="#">Open in email</a>
+        <button type="button" id="copy">Copy template</button>
+      </div>
+      <p class="hint" id="copied" hidden>Copied. Paste it into a new email.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>How you're scored (10 points)</h2>
+    <table class="score">
+      <tbody>
+        <tr><td>2</td><td>You worked through the search and the swap with your partner.</td></tr>
+        <tr><td>2</td><td>Your song is one you really listen to, school-appropriate, with the clip ready to play.</td></tr>
+        <tr><td>2</td><td>You name a theme that fits both songs, and a musical thing we can hear in the clips.</td></tr>
+        <tr><td>4</td><td>Your email is in by the bell, with all four lines filled in (1 point each).</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+</main>
+
+<footer>Kent Laboratory Academy · Room 1050</footer>
+
+<script>
+  const songs = [
+    ["Prologue / Jet Song", "Belonging, turf, your crew", "Prologue Jet Song"],
+    ["America", "Home, immigrant identity, two sides of one place", "America"],
+    ["Maria / Tonight", "Love across the line", "Maria Tonight"],
+    ["Tonight Quintet", "Everyone waiting for the same night, for different reasons", "Tonight Quintet"],
+    ["Cool", "Anger, keeping it together under pressure", "Cool"],
+    ["Gee, Officer Krupke", "How adults and the system see teenagers", "Gee Officer Krupke"],
+    ["I Feel Pretty", "Joy, how you see yourself", "I Feel Pretty"],
+    ["Somewhere", "Hope for a place where you belong", "Somewhere"],
+    ["A Boy Like That / I Have a Love", "Loyalty vs. love, grief", "A Boy Like That I Have a Love"]
+  ];
+  const tbody = document.getElementById("songs");
+  for (const [name, theme, q] of songs) {
+    const tr = document.createElement("tr");
+    const a = document.createElement("a");
+    a.href = "https://www.youtube.com/results?search_query=" + encodeURIComponent("West Side Story 1961 " + q);
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.textContent = name;
+    const td1 = document.createElement("td"); td1.appendChild(a);
+    const td2 = document.createElement("td"); td2.textContent = theme;
+    tr.append(td1, td2);
+    tbody.appendChild(tr);
+  }
+
+  const template = document.getElementById("template").textContent;
+  document.getElementById("mailto").href =
+    "mailto:Benjamin.Draper@kent.k12.wa.us?subject=" +
+    encodeURIComponent("Soundtrack Swap - Your Name") +
+    "&body=" + encodeURIComponent(template);
+
+  document.getElementById("copy").addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(template);
+      document.getElementById("copied").hidden = false;
+    } catch (e) {
+      const r = document.createRange();
+      r.selectNodeContents(document.getElementById("template"));
+      const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+    }
+  });
+</script>
+</body>
+</html>
